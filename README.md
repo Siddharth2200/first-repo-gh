@@ -1,2 +1,2 @@
-# first-repo-gh
+# Our first Git Repo
 The very first GitHub Repository
